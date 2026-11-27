@@ -1,0 +1,59 @@
+{
+  "cases": {
+    "D11": {
+      "revision": 3,
+      "paper": "fold",
+      "faces": {
+        "front": "f31",
+        "back": "b31"
+      },
+      "holder": "R11"
+    },
+    "D12": {
+      "revision": 2,
+      "paper": "card",
+      "faces": {
+        "front": "f12"
+      },
+      "holder": "R12"
+    }
+  },
+  "cassettes": {
+    "A1": {
+      "room": "north",
+      "papers": [
+        "F001",
+        "F002"
+      ],
+      "kind": "fold"
+    },
+    "B1": {
+      "room": "south",
+      "papers": [
+        "F003"
+      ],
+      "kind": "fold"
+    },
+    "B2": {
+      "room": "south",
+      "papers": [
+        "C024"
+      ],
+      "kind": "card"
+    }
+  },
+  "counters": {
+    "north": [
+      "N4"
+    ],
+    "south": [
+      "S2",
+      "S3"
+    ]
+  },
+  "device_channels": [
+    "desk",
+    "optical",
+    "printer"
+  ]
+}
